@@ -1,0 +1,4 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+GET Kinh Doanh,20,109,82,176,22.52,0.00%,207.275,560.62,0.25,276963.1
+GET Khoa Hoc,20,124,92,286,47.32,0.00%,209.008,550.41,0.52,269664.4
+TOTAL,40,117,82,286,37.8,0.00%,410.467,1095.57,0.76,273313.8

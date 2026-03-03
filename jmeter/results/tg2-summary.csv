@@ -1,0 +1,4 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+GET Homepage,50,107,77,169,20.57,0.000%,1.69578,519.98,0.19,313991.7
+GET Sports,50,62,44,113,13.14,0.000%,1.69843,524.72,0.20,316357.6
+TOTAL,100,84,44,169,28.70,0.000%,3.38547,1042.01,0.39,315174.7
