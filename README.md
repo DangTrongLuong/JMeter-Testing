@@ -102,6 +102,12 @@
 
 ---
 
+## Video Chạy Test JMeter vơi trang web vnexpress.vn
+
+![Video Test](./jmeter/results/video/Video_Test.mp4)
+
+---
+
 ## 4. So Sánh 3 Kịch Bản ̣(Giá trị trung bình tổng hợp từ tất cả sampler trong TG)
 
 | Kịch bản        | Threads | Avg Response Time | Throughput    | Error Rate |
